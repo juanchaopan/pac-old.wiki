@@ -51,4 +51,4 @@ android {
 }
 //...
 ```
-* On Android Studio IDE, click File -> New -> Import Module, then select the folder you unzip PAC generated zip file.
+* On Android Studio IDE, click File -> New -> Import Module, then select the folder you unzip PAC generated android module.
