@@ -4,5 +4,5 @@ PAC is a code generator, which generates
 
 It aims at
 * Fasten your Android project development
-* Avoid most of the common errors by keep you free from manually coding
+* Avoid most of the common mistakes by keep you free from manually coding
 * Nice interface for front-end developer
