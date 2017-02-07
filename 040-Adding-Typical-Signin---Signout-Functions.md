@@ -1,3 +1,4 @@
+Before you start to add signin/signout functionality, you should design your user-role-authority modules(of course, in PAC Workbench).
 Here I create some simple database tables: User, Role, Authority.
 ```sql
 set client_encoding=UTF8;
