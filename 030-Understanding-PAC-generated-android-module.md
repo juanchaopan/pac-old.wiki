@@ -31,16 +31,18 @@ To use the generated Android module,
 * edit build.gradle file in app module
 ```gradle
 android {
-        //...
+        // when targetCompatibility and sourceCompatibility set to 1.8, jackOptions must be enabled
         jackOptions {
             enabled true
         }
     }
     //...
     compileOptions {
+        // optional but recommended to set to 1.8 to use lambda expression
         targetCompatibility 1.8
         sourceCompatibility 1.8
     }
+    //required, since Jackson JSON library has conflicts on license file
     packagingOptions {
         exclude 'META-INF/LICENSE'
         exclude 'META-INF/LICENSE.txt'
