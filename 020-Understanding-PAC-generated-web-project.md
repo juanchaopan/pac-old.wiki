@@ -54,4 +54,4 @@ Additional controllers (typically, signin/signout functions)
 Put java classes implementing Executor interface here to override default business logic such as Get, Add, Update, Delete and Query
 
 * **/src/main/java/{yourpackage}/configurator/{anyname}.java**<br/>
-Put java classes implementing Configurator interface here to define triggers and locate attachment folder. Typically for privileges check and audit trails.
+Put java classes implementing Configurator interface here to define triggers and locate attachment folder. Typically use it for privileges check and audit trails.
