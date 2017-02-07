@@ -19,5 +19,9 @@ Java bean, particularly for android, for each module
 Mask class for each module
 
 * **/src/main/java/{yourpackage}/view/***<br/>
-They are the view interfaces in MVP pattern. Each module has two view: XxxView or XxxListView. The time front-end developers create either activities or fragments, should trying efforts to implement the proper view.
+These are the view interfaces in MVP pattern. Each module has two view: XxxView or XxxListView. The time front-end developers create either activities or fragments, should trying efforts to implement the proper view.
 
+* **/src/main/java/{yourpackage}/stub/***<br/>
+These are the model classed in MVP pattern. Each module has a XxxStub class providing the following methods to interconnect with back-end. 
+ * RESTful methods: Get, Add, Update, Count, Delete and Query
+ * Attachment methods: downloadAttach, uploadAttach, deleteAttaches, listAttaches
