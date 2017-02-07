@@ -92,7 +92,7 @@ INSERT INTO PUBLIC_CRP.F0321 (RARLID,RAAUID) VALUES ('T','Address_File');
 ```
 
 The signin/signout Controller will be like this:
-/src/main/java/{yourpackage}/controller/AppStub.java
+AppController.java
 ```java
 package com.kerryprops.mp.server.controller;
 
@@ -152,5 +152,56 @@ public class AppController {
     @Value(value = "#{jackson}")
     private ObjectMapper jackson;
 
+}
+```
+The signin/signout Stub will be like this:
+AppStub.java
+```java
+package com.kerryprops.mp.gen.stub;
+
+import android.content.Context;
+
+import com.kerryprops.mp.gen.RetrofitFactory;
+
+import io.reactivex.Flowable;
+import io.reactivex.schedulers.Schedulers;
+import retrofit2.Response;
+import retrofit2.http.GET;
+import retrofit2.http.Query;
+
+/**
+ * Created by Administrator on 2/4/2017.
+ */
+
+public class AppStub {
+    private static AppStub service;
+    private Api api;
+
+    public AppStub(Context context) {
+        api = RetrofitFactory.getInstance(context).create(Api.class);
+    }
+
+    public static AppStub getInstance(Context context) {
+        if (service == null) {
+            service = new AppStub(context);
+        }
+        return service;
+    }
+
+    public Flowable<Response<Void>> signin(Integer usid, String uspswd) {
+        return api.signin(usid, uspswd).subscribeOn(Schedulers.io());
+    }
+
+    public Flowable<Response<Void>> signout() {
+        return api.signout().subscribeOn(Schedulers.io());
+    }
+
+    public interface Api {
+        @GET("api/app/signin/")
+        Flowable<Response<Void>> signin(@Query("usid") Integer usid, @Query("uspswd") String uspswd);
+
+        @GET("api/app/signout/")
+        Flowable<Response<Void>> signout();
+    }
 }
 ```
