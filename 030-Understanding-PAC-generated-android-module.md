@@ -57,3 +57,5 @@ android {
 * On Android Studio IDE, click File -> New -> Import Module, then select the folder you unzip PAC generated android module.
 
 Usually, you need to add the following to the imported android module:
+* **/src/main/java/{yourpackage}/stub/{anyname}.java**<br/>
+Additional stubs (typically, signin/signout functions)
