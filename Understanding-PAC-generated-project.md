@@ -8,7 +8,7 @@ Note that **configurator** and **executor** does not exist by default. But in mo
 
  * **/build.gradle**<br/>
 According to what type of the data sources you define, this gradle file automatically include their JDBC driver.<br/>
-(Note: If you use Oracle database, you need to copy **ojdbc.jar** into the root folder manually. It is for the licence problem that you cannot download Oracle JDBC driver from maven repository.)
+(Note: If you use Oracle database, you need to copy **ojdbc.jar** into the root folder manually. It is for the licence problem that downloading Oracle JDBC driver from maven repository is not available.)
 
  * **/src/main/webapp/WEB-INF/applicationContext.xml**<br/>
 Spring context definition
