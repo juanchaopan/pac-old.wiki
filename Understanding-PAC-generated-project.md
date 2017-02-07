@@ -7,7 +7,7 @@ Look at the it's folder hierarchy structure
 Note that **configurator** and **executor** does not exist by default. But in most circumstances you need to add it yourself.
 
  * **/build.gradle**<br/>
-According to what type of the data sources you define, this gradle file automatically include their library.<br/>
+According to what type of the data sources you define, this gradle file automatically include their JDBC driver.<br/>
 (Note: If you use Oracle database, you need to copy **ojdbc.jar** into the root folder manually. It is for the licence problem that you cannot download Oracle JDBC driver from maven repository.)
 
  * **/src/main/webapp/WEB-INF/applicationContext.xml**<br/>
