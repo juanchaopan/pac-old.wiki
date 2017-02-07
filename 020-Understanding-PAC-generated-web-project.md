@@ -43,7 +43,7 @@ But adding new files are probably feasible.
 
 If everything in your PAC project is correct, i.e. datasource and baseUrl ,etc. Just simply build it with gradle, and deploy the war file.
 
-But usually, you need to add the following to your project before deployment
+But usually, you need to add the following to your project before deployment, according to the business requirement
 * **/src/main/webapp/WEB-INF/{anyname}.properties**<br/>
 Additional properties files
 
