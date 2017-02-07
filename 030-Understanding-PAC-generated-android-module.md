@@ -27,6 +27,9 @@ These are the model classed in MVP pattern. Each module has a XxxStub class prov
  * Attachment methods: downloadAttach, uploadAttach, deleteAttaches, listAttaches
 All methods returns RxJava2 **Flowable** object.
 
+* **/src/main/res/values/strings.xml**<br/>
+app_name
+
 To use the generated Android module,
 * Create a new project in Android Studio and set minSdkVersion to at least 9
 * edit build.gradle file in app module
@@ -52,3 +55,5 @@ android {
 //...
 ```
 * On Android Studio IDE, click File -> New -> Import Module, then select the folder you unzip PAC generated android module.
+
+Usually, you need to add the following to the imported android module:
