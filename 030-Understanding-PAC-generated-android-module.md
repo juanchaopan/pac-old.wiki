@@ -19,5 +19,5 @@ Java bean, particularly for android, for each module
 Mask class for each module
 
 * **/src/main/java/{yourpackage}/view/***<br/>
-They are the view interfaces in MVP pattern. Each module has two view: XxxView or XxxListView.<br/>
-The time front-end developers create either activities or fragments, should trying efforts to implement the proper view.
+They are the view interfaces in MVP pattern. Each module has two view: XxxView or XxxListView. The time front-end developers create either activities or fragments, should trying efforts to implement the proper view.
+
