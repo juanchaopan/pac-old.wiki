@@ -32,7 +32,7 @@ app_name
 
 To use the generated Android module,
 * Create a new project in Android Studio and set minSdkVersion to at least 9
-* edit build.gradle file in app module
+* Edit build.gradle file in app module
 ```gradle
 android {
         // when targetCompatibility and sourceCompatibility set to 1.8, jackOptions must be enabled
