@@ -3,6 +3,6 @@ PAC is a code generator, which generates
 * Android Module
 
 It aims at
-* Fasten your project development
+* Fasten your Android project development
 * Avoid most of the common errors by keep you free from manually coding
 * Nice interface for front-end developer
