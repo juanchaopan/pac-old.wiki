@@ -32,7 +32,7 @@ Common utils and classes
 Java bean for each module
 
 * **/src/main/java/{yourpackage}/mask/***<br/>
-Mask class for each module. In short, if you select some of the fileds, not select *, from a table, you indicate a mask to do that.
+Mask class for each module. In short, if you select(or update) some of the fileds, not select(or update) *, from a table, you indicate a mask to do that.
 
 * **/src/main/java/{yourpackage}/mapper/***<br/>
 Mybatis mapper interfaces
