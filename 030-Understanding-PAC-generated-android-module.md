@@ -25,7 +25,7 @@ These are the view interfaces in MVP pattern. Each module has two view: XxxView 
 These are the model classed in MVP pattern. Each module has a XxxStub class providing the following methods to interconnect with back-end. 
  * RESTful methods: Get, Add, Update, Count, Delete and Query
  * Attachment methods: downloadAttach, uploadAttach, deleteAttaches, listAttaches
-All methods returns RxJava2 **Flowable<Response<...>>** object.
+All methods returns RxJava2 **Flowable** object.
 
 To use the generated Android module,
 * Create a new project in Android Studio and set minSdkVersion to at least 9
