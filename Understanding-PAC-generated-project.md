@@ -4,7 +4,7 @@ PAC generates
 
 Look at the it's folder hierarchy structure
 ![](https://raw.githubusercontent.com/p8499/raw/master/generated.png)
-Note that **configurator** and **executor** does not exist by default. But in most circumstances you need to add it yourself.
+Note that **configurator** and **executor** does not exist by default. But in most circumstances you need to create it yourself.
 
  * **/build.gradle**<br/>
 According to what type of the data sources you define, this gradle file automatically include their JDBC driver.<br/>
