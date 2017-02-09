@@ -35,12 +35,13 @@ To use the generated Android module,
 * Edit build.gradle file in app module
 ```gradle
 android {
-        defaultConfig {
-            // when targetCompatibility and sourceCompatibility set to 1.8, jackOptions must be enabled
-            jackOptions {
-                enabled true
-            }
+    ...
+    defaultConfig {
+        // when targetCompatibility and sourceCompatibility set to 1.8, jackOptions must be enabled
+        jackOptions {
+            enabled true
         }
+    }
     // optional but recommended to set to 1.8 to use lambda expression
     compileOptions {
         targetCompatibility 1.8
